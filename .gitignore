@@ -1,0 +1,17 @@
+# Python virtual environments
+backend/my_env/
+backend/__pycache__/
+*.pyc
+
+# Node/React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+
+# VSCode
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
